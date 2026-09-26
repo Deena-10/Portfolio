@@ -33,31 +33,6 @@ window.addEventListener("scroll", () => {
   }
 }, { passive: true });
 
-// ── Custom Cursor ──
-const cursorDot  = document.createElement("div");
-const cursorRing = document.createElement("div");
-cursorDot.className  = "cursor-dot";
-cursorRing.className = "cursor-ring";
-document.body.append(cursorDot, cursorRing);
-
-let mouseX = window.innerWidth  / 2;
-let mouseY = window.innerHeight / 2;
-let ringX  = mouseX;
-let ringY  = mouseY;
-
-window.addEventListener("mousemove", (e) => {
-  mouseX = e.clientX;
-  mouseY = e.clientY;
-  cursorDot.style.transform = `translate(${mouseX}px, ${mouseY}px)`;
-});
-
-const tickCursor = () => {
-  ringX += (mouseX - ringX) * 0.15;
-  ringY += (mouseY - ringY) * 0.15;
-  cursorRing.style.transform = `translate(${ringX}px, ${ringY}px)`;
-  requestAnimationFrame(tickCursor);
-};
-tickCursor();
 
 // Hover state for cursor
 const hoverTargets = "a, button, .proj-card, .about-card, .svc-card, .skill-card, .cert-card, .t-card, .ach-item, .a-stat, .hero-chips span, .caps-grid span, .skill-pills span, .proj-tags span, .t-tags span";
