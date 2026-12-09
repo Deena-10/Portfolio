@@ -281,8 +281,15 @@ img { display: block; max-width: 100%; }
 .hero .btn-outline:hover {
   border-color: var(--hero-accent-2); color: var(--hero-accent-2);
 }
-.hero .btn-ghost { color: var(--hero-muted); }
-.hero .btn-ghost:hover { color: var(--hero-accent); }
+.hero .btn-resume {
+  background: var(--hero-surface); color: var(--feature-head);
+  border: 1px solid var(--feature-head-mid);
+}
+.hero .btn-resume:hover {
+  border-color: var(--feature-head);
+  background: rgba(12, 95, 104, 0.08);
+  transform: translateY(-2px);
+}
 
 /* Buttons (General) */
 .btn-primary {
@@ -304,12 +311,15 @@ img { display: block; max-width: 100%; }
   display: inline-block;
 }
 .btn-outline:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-2px); }
-.btn-ghost {
-  background: transparent; color: var(--ink-muted);
+.btn-resume {
+  background: var(--surface); color: var(--feature-head);
   font-family: var(--ff-mono); font-size: .7rem; letter-spacing: .09em;
-  text-transform: uppercase; padding: 13px 18px; border-radius: 999px;
-  cursor: pointer; transition: color .2s;
-  display: inline-flex; align-items: center; gap: 6px;
+  text-transform: uppercase; padding: 13px 22px; border-radius: 999px;
+  border: 1px solid var(--feature-head-mid); cursor: pointer;
+  font-weight: 500;
+  box-shadow: var(--glass-highlight);
+  transition: border-color .2s, background .2s, transform .18s;
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
 }
 
 /* 3-Card Floating Showcase Deck */
@@ -1051,8 +1061,14 @@ main {
   .flank-val { font-size: 1.45rem; }
   .about-stats { grid-template-columns: repeat(2, 1fr); }
   .a-stat:last-child { grid-column: 1 / -1; }
-  .hero-actions { flex-direction: column; width: 100%; }
-  .btn-primary, .btn-outline, .btn-ghost { text-align: center; justify-content: center; }
+  .hero-actions {
+    display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px;
+    width: 100%;
+  }
+  .hero-actions .btn-primary { grid-column: 1 / -1; }
+  .btn-primary, .btn-outline, .btn-resume {
+    text-align: center; justify-content: center; padding: 12px 14px; font-size: .64rem;
+  }
 }
 
 /* ══ HELLO LOADER (theme-aware) ══ */
