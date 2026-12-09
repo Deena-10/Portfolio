@@ -23,9 +23,6 @@
   <header class="nav" id="top">
     <div class="nav-inner">
       <a href="#top" class="nav-logo">DM<span class="nav-logo-dot">.</span></a>
-      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
       <ul class="nav-links">
         <li><a href="#about">About</a></li>
         <li><a href="#experience">Experience</a></li>
@@ -34,7 +31,12 @@
         <li><a href="#certifications">Achievements</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
-      <a class="nav-cta" href="#contact">Hire Me</a>
+      <div class="nav-actions">
+        <a class="nav-cta" href="#contact">Hire Me</a>
+        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -43,67 +45,133 @@
     <div class="hero-glow"></div>
 
     <div class="hero-inner">
-      <div class="hero-left">
-        <div class="hero-badge">
-          <span class="ping"></span>
-          Available — Full Stack · DevOps · Cloud · Networking Roles
+      <div class="hero-top-grid">
+        <div class="hero-flank hero-flank-left">
+          <div class="flank-stat">
+            <span class="flank-val">3</span>
+            <span class="flank-lbl">Internships</span>
+            <span class="flank-sub">Cloud · Full Stack · Support</span>
+          </div>
+          <div class="flank-stat">
+            <span class="flank-val">6+</span>
+            <span class="flank-lbl">Shipped &amp; AI Builds</span>
+            <span class="flank-sub">Production &amp; Open-Source</span>
+          </div>
         </div>
-        <h1 class="hero-title">
-          <span class="hero-title-line">Full Stack</span>
-          <span class="hero-title-line hero-title-italic">Developer</span>
-          <span class="hero-title-line">& DevOps</span>
-          <span class="hero-title-line hero-title-accent">Engineer.</span>
-        </h1>
-        <p class="hero-desc">
-          I'm <strong>Deenadhayalan M</strong> — bridging React frontends with robust Java/Spring Boot backends, architecting scalable microservices, and deepening expertise in DevOps pipelines and networking to ship reliable, production-grade products.
-        </p>
-        <div class="hero-chips">
-          <span>Java & Spring Boot</span>
-          <span>React / Next.js</span>
-          <span>DevOps & CI/CD</span>
-          <span>Networking</span>
-          <span>Microservices</span>
+
+        <div class="hero-center">
+          <div class="hero-badge">
+            <span class="ping"></span>
+            Available — Full Stack · DevOps · Cloud · Networking
+          </div>
+          <h1 class="hero-title">
+            Full Stack <em class="hero-title-italic">Developer</em><br />
+            &amp; DevOps <span class="hero-title-accent">Engineer.</span>
+          </h1>
+          <p class="hero-desc">
+            I'm <strong>Deenadhayalan M</strong> — bridging React frontends with robust Java/Spring Boot backends, architecting scalable microservices, and deepening expertise in DevOps pipelines and networking to ship reliable, production-grade products.
+          </p>
+          <div class="hero-actions">
+            <a href="mailto:mdeena910@gmail.com" class="btn-primary">Connect with Me</a>
+            <a href="#projects" class="btn-outline">View Work →</a>
+            <a href="assets/Deena_SDE.pdf" download class="btn-ghost">↓ Resume</a>
+          </div>
         </div>
-        <div class="hero-actions">
-          <a href="mailto:mdeena910@gmail.com" class="btn-primary">Connect with Me</a>
-          <a href="#projects" class="btn-outline">View Work →</a>
-          <a href="assets/Deena_SDE.pdf" download class="btn-ghost">↓ Resume</a>
+
+        <div class="hero-flank hero-flank-right">
+          <div class="flank-stat">
+            <span class="flank-val">9</span>
+            <span class="flank-lbl">Certifications</span>
+            <span class="flank-sub">Cloud · AI · Java · Networking</span>
+          </div>
+          <div class="flank-stat">
+            <span class="flank-val">4</span>
+            <span class="flank-lbl">Core Domains</span>
+            <span class="flank-sub">Full Stack · DevOps · Cloud · AI</span>
+          </div>
         </div>
       </div>
 
-      <aside class="hero-card">
-        <div class="hero-card-top">
-          <span class="hero-card-label">Snapshot</span>
-          <span class="hero-card-status"><span class="ping-sm"></span>Open to work</span>
-        </div>
-        <div class="hero-card-stats">
-          <div class="hc-stat">
-            <span class="hc-stat-val">3</span>
-            <span class="hc-stat-key">Internships</span>
-            <span class="hc-stat-sub">Cloud · Full Stack · Support</span>
+      <!-- 3-Card Floating Showcase Deck -->
+      <div class="hero-deck">
+        <div class="deck-card">
+          <div class="deck-head">
+            <span class="deck-dot"></span>
+            <span>Core Architecture</span>
           </div>
-          <div class="hc-stat">
-            <span class="hc-stat-val">6+</span>
-            <span class="hc-stat-key">Projects</span>
-            <span class="hc-stat-sub">Production & open-source</span>
-          </div>
-          <div class="hc-stat">
-            <span class="hc-stat-val">Full Stack</span>
-            <span class="hc-stat-key">Focus</span>
-            <span class="hc-stat-sub">Java · React · DevOps · Networking</span>
+          <div class="deck-list">
+            <div class="deck-row">
+              <strong>Backend &amp; APIs</strong>
+              <span class="deck-pill">Spring Boot</span>
+            </div>
+            <div class="deck-row">
+              <strong>Frontend UI</strong>
+              <span class="deck-pill">React / Next.js</span>
+            </div>
+            <div class="deck-row">
+              <strong>Local AI Agents</strong>
+              <span class="deck-pill deck-pill-alt">LangGraph</span>
+            </div>
+            <div class="deck-row">
+              <strong>Cloud &amp; Infra</strong>
+              <span class="deck-pill">Docker · Terraform</span>
+            </div>
           </div>
         </div>
-        <div class="hero-card-links">
-          <a href="https://github.com/Deena-10" target="_blank" rel="noopener" class="hc-link">GitHub ↗</a>
-          <a href="https://linkedin.com/in/deenadhayalanm10" target="_blank" rel="noopener" class="hc-link">LinkedIn ↗</a>
-          <a href="https://deena-10.github.io/Portfolio" target="_blank" rel="noopener" class="hc-link">Portfolio ↗</a>
-        </div>
-      </aside>
-    </div>
 
-    <div class="hero-scroll">
-      <span>Scroll</span>
-      <div class="hero-scroll-line"></div>
+        <div class="deck-card deck-card-center">
+          <div class="deck-head">
+            <span class="deck-dot"></span>
+            <span>Delivery Snapshot</span>
+            <span class="deck-status"><span class="ping-sm"></span>Open to work</span>
+          </div>
+          <div class="deck-big">
+            <span class="deck-big-val">6+</span>
+            <span class="deck-big-sub">/ production &amp; AI builds</span>
+          </div>
+          <svg class="deck-spark" viewBox="0 0 240 54" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="sparkFill" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="currentColor" stop-opacity="0.28"/>
+                <stop offset="100%" stop-color="currentColor" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <path d="M4 44 L44 36 L84 39 L124 25 L164 28 L204 14 L236 8 L236 54 L4 54 Z" fill="url(#sparkFill)"/>
+            <path d="M4 44 L44 36 L84 39 L124 25 L164 28 L204 14 L236 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div class="hero-card-links">
+            <a href="https://github.com/Deena-10" target="_blank" rel="noopener" class="hc-link">GitHub ↗</a>
+            <a href="https://linkedin.com/in/deenadhayalanm10" target="_blank" rel="noopener" class="hc-link">LinkedIn ↗</a>
+            <a href="https://deena-10.github.io/Portfolio" target="_blank" rel="noopener" class="hc-link">Portfolio ↗</a>
+          </div>
+        </div>
+
+        <div class="deck-card">
+          <div class="deck-head">
+            <span class="deck-dot"></span>
+            <span>Selected Highlights</span>
+          </div>
+          <div class="deck-list">
+            <div class="deck-row">
+              <strong>Bliss Tours</strong>
+              <span class="deck-pill">Live</span>
+            </div>
+            <div class="deck-row">
+              <strong>Shoppino E-Commerce</strong>
+              <span class="deck-pill">Full Stack</span>
+            </div>
+            <div class="deck-row">
+              <strong>IT Service Desk</strong>
+              <span class="deck-pill deck-pill-alt">Enterprise</span>
+            </div>
+            <div class="deck-row">
+              <strong>Local Java AI Team</strong>
+              <span class="deck-pill deck-pill-alt">Multi-Agent</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
     </div>
   </section>
 
@@ -272,7 +340,7 @@
       <div class="projects-grid">
 
         <!-- 01 Bliss Tours -->
-        <div class="proj-card reveal">
+        <div class="proj-card proj-card-spotlight reveal">
           <div class="proj-card-top">
             <div class="proj-num">01</div>
             <div class="proj-links">
@@ -282,7 +350,7 @@
           <h3>Bliss Tours — Travel Booking Platform</h3>
           <p>Production tour &amp; transport booking web app for a real travel business. Customers browse routes, pick vehicles, book one-way/round trips, pay via Razorpay, and receive PDF invoices with QR codes. Admins manage the full fleet, drivers, routes, and billing.</p>
           <div class="proj-tags">
-            <span>Next.js 15</span><span>TypeScript</span><span>React 19</span>
+            <span>Next.js</span><span>TypeScript</span><span>React</span>
             <span>Tailwind</span><span>Prisma</span><span>PostgreSQL</span>
             <span>NextAuth</span><span>Razorpay</span><span>Radix UI</span>
           </div>
@@ -298,7 +366,7 @@
             </div>
           </div>
           <h3>Shoppino — Full Stack E-Commerce</h3>
-          <p>Production-grade e-commerce app with Spring Boot 3.5 backend, React 19 frontend, complete auth (JWT + Google OAuth2 + email OTP), Razorpay payments, role-based access, and full admin panel for products &amp; orders.</p>
+          <p>Production-grade e-commerce app with Spring Boot backend, React frontend, complete auth (JWT + Google OAuth2 + email OTP), Razorpay payments, role-based access, and full admin panel for products &amp; orders.</p>
           <div class="proj-feature-grid">
             <div class="pf-item">
               <strong>Smooth Sign-In &amp; Auth</strong>
@@ -326,8 +394,8 @@
             </div>
           </div>
           <div class="proj-tags" style="margin-top:16px">
-            <span>Java 17</span><span>Spring Boot 3.5</span><span>Spring Security</span>
-            <span>React 19</span><span>MySQL</span><span>JWT</span>
+            <span>Java</span><span>Spring Boot</span><span>Spring Security</span>
+            <span>React</span><span>MySQL</span><span>JWT</span>
             <span>Google OAuth2</span><span>Razorpay</span><span>JPA/Hibernate</span>
           </div>
           <div class="proj-year">2025</div>
@@ -353,7 +421,7 @@
             </div>
           </div>
           <h3>Enterprise IT Service Desk Platform</h3>
-          <p>Decoupled full-stack corporate service desk with Spring Boot 3, Java 17, React 18, TypeScript, and PostgreSQL 17. Built around a zero-AI deterministic runtime featuring RBAC, Flyway migrations, SLA enforcement, optimistic locking, and a 14-point security audit hardening—backed by an external offline LangGraph + Ollama developer harness.</p>
+          <p>Decoupled full-stack corporate service desk with Spring Boot, Java, React, TypeScript, and PostgreSQL. Built around a zero-AI deterministic runtime featuring RBAC, Flyway migrations, SLA enforcement, optimistic locking, and a 14-point security audit hardening—backed by an external offline LangGraph + Ollama developer harness.</p>
           <div class="proj-feature-grid">
             <div class="pf-item">
               <strong>Role-Based Access</strong>
@@ -381,9 +449,9 @@
             </div>
           </div>
           <div class="proj-tags" style="margin-top:16px">
-            <span>Java 17</span><span>Spring Boot 3</span><span>Spring Security</span>
-            <span>React 18</span><span>TypeScript</span><span>Tailwind CSS</span>
-            <span>Vite</span><span>Axios</span><span>PostgreSQL 17</span>
+            <span>Java</span><span>Spring Boot</span><span>Spring Security</span>
+            <span>React</span><span>TypeScript</span><span>Tailwind CSS</span>
+            <span>Vite</span><span>Axios</span><span>PostgreSQL</span>
             <span>Flyway</span><span>JUnit 5</span><span>Mockito</span>
             <span>LangGraph</span><span>Ollama</span>
           </div>
@@ -399,7 +467,7 @@
             </div>
           </div>
           <h3>Local Java AI Team — Multi-Agent Codegen</h3>
-          <p>100% local multi-agent AI system powered by Python 3.12, LangGraph, and Ollama (qwen2.5-coder:7b) that designs, reviews, builds, and tests a runnable Spring Boot 3.5 REST API on-device with zero cloud APIs or external data transfer.</p>
+          <p>100% local multi-agent AI system powered by Python, LangGraph, and Ollama (qwen2.5-coder) that designs, reviews, builds, and tests a runnable Spring Boot REST API on-device with zero cloud APIs or external data transfer.</p>
           <div class="proj-feature-grid">
             <div class="pf-item">
               <strong>Collaborative AI Agents</strong>
@@ -427,8 +495,8 @@
             </div>
           </div>
           <div class="proj-tags" style="margin-top:16px">
-            <span>Python 3.12</span><span>LangGraph</span><span>Ollama</span>
-            <span>qwen2.5-coder:7b</span><span>Java 17</span><span>Spring Boot 3.5</span>
+            <span>Python</span><span>LangGraph</span><span>Ollama</span>
+            <span>qwen2.5-coder</span><span>Java</span><span>Spring Boot</span>
             <span>Spring Data JPA</span><span>PostgreSQL</span><span>Maven</span>
             <span>JUnit 5</span><span>Mockito</span><span>AssertJ</span><span>MockMvc</span>
           </div>
@@ -559,8 +627,8 @@
         <div class="skill-card reveal">
           <h4>Languages</h4>
           <div class="skill-pills">
-            <span>Java 17</span><span>JavaScript</span><span>TypeScript</span>
-            <span>SQL</span><span>Python 3.12</span>
+            <span>Java</span><span>JavaScript</span><span>TypeScript</span>
+            <span>SQL</span><span>Python</span>
           </div>
         </div>
         <div class="skill-card reveal">

@@ -121,11 +121,10 @@ sections.forEach((sec) => sectionObserver.observe(sec));
 const styleTag = document.createElement("style");
 styleTag.textContent = `
   .nav-links a.active {
-    background: var(--blue-dim);
-    color: var(--blue);
+    color: var(--nav-ink);
   }
-  .nav.nav-scrolled {
-    box-shadow: 0 4px 30px rgba(0,0,0,0.5);
+  .nav.nav-scrolled .nav-inner {
+    box-shadow: var(--card-shadow-hover);
   }
 `;
 document.head.appendChild(styleTag);
