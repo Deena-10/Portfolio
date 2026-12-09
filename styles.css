@@ -185,21 +185,21 @@ img { display: block; max-width: 100%; }
   position: relative;
   background: var(--hero-bg);
   color: var(--hero-ink);
-  padding: 118px 24px 56px;
+  padding: 102px 24px 44px;
   overflow: hidden;
   border-bottom: 1px solid var(--hero-hairline);
 }
 .hero-glow {
   position: absolute; inset: 0; z-index: 0;
   background:
-    radial-gradient(640px 380px at 50% 58%, color-mix(in srgb, var(--hero-accent) 10%, transparent), transparent 68%),
-    radial-gradient(560px 340px at 50% 66%, color-mix(in srgb, var(--feature-head) 7%, transparent), transparent 70%);
+    radial-gradient(640px 380px at 50% 58%, rgba(83, 156, 14, 0.085), transparent 68%),
+    radial-gradient(560px 340px at 50% 66%, rgba(12, 95, 104, 0.06), transparent 70%);
   pointer-events: none;
 }
 .hero-inner {
   position: relative; z-index: 1;
   max-width: 1160px; margin: 0 auto;
-  display: flex; flex-direction: column; gap: 38px;
+  display: flex; flex-direction: column; gap: 30px;
 }
 .hero-top-grid {
   display: grid;
@@ -268,7 +268,7 @@ img { display: block; max-width: 100%; }
 /* Hero Buttons */
 .hero .btn-primary {
   background: var(--hero-accent); color: var(--hero-btn-ink);
-  box-shadow: 0 12px 32px -8px color-mix(in srgb, var(--hero-accent) 48%, transparent);
+  box-shadow: 0 12px 32px -8px rgba(83, 156, 14, 0.42);
 }
 .hero .btn-primary:hover {
   filter: brightness(1.08);
@@ -330,10 +330,10 @@ img { display: block; max-width: 100%; }
   display: flex; flex-direction: column; gap: 14px;
 }
 .deck-card-center {
-  border-color: color-mix(in srgb, var(--hero-accent) 34%, transparent);
+  border-color: var(--accent-mid);
   box-shadow:
     var(--hero-shadow),
-    0 0 56px -20px color-mix(in srgb, var(--hero-accent) 26%, transparent);
+    0 0 56px -20px var(--accent-dim);
 }
 .deck-head {
   display: flex; align-items: center; gap: 8px;
@@ -366,15 +366,15 @@ img { display: block; max-width: 100%; }
 .deck-pill {
   font-family: var(--ff-mono); font-size: .56rem; letter-spacing: .06em;
   text-transform: uppercase; padding: 3px 9px; border-radius: 999px;
-  background: color-mix(in srgb, var(--hero-accent) 18%, transparent);
+  background: var(--accent-dim);
   color: var(--hero-accent);
-  border: 1px solid color-mix(in srgb, var(--hero-accent) 36%, transparent);
+  border: 1px solid var(--accent-mid);
   white-space: nowrap;
 }
 .deck-pill-alt {
-  background: color-mix(in srgb, var(--hero-accent-2) 18%, transparent);
+  background: var(--accent-2-dim);
   color: var(--hero-accent-2);
-  border-color: color-mix(in srgb, var(--hero-accent-2) 36%, transparent);
+  border-color: var(--accent-2-mid);
 }
 .deck-big { display: flex; align-items: baseline; gap: 8px; }
 .deck-big-val {
